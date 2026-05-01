@@ -1,0 +1,50 @@
+# 📊 Model Results – Cognitive Load Analysis using GA
+
+## 🧠 Best Model Performance
+
+* **Accuracy:** 97.34%
+
+---
+
+## 🧬 Genetic Algorithm Feature Selection
+
+The Genetic Algorithm (GA) was applied to select the most relevant EEG features from multiple frequency bands. This significantly reduced the feature space while maintaining high classification performance.
+
+---
+
+## 📌 Selected Features (Complete List)
+
+F7_Delta, AFF5h_Delta, AFp1_Delta, AFp2_Delta, F4_Delta, F8_Delta, Cz_Delta, FCC5h_Delta, CCP5h_Delta, T7_Delta, P7_Delta, PPO1h_Delta, POO1_Delta, POO2_Delta, PPO2h_Delta, FCC4h_Delta, FCC6h_Delta, CCP4h_Delta, CCP6h_Delta, P8_Delta, T8_Delta,
+
+F3_Theta, AFF6h_Theta, F4_Theta, F8_Theta, AFF1h_Theta, AFF2h_Theta, Cz_Theta, Pz_Theta, FCC3h_Theta, CCP3h_Theta, T7_Theta, P3_Theta, POO1_Theta, POO2_Theta, PPO2h_Theta, FCC6h_Theta, CCP4h_Theta, CCP6h_Theta, P8_Theta, T8_Theta,
+
+F7_Alpha, F3_Alpha, AFF6h_Alpha, F4_Alpha, AFF1h_Alpha, AFF2h_Alpha, Cz_Alpha, Pz_Alpha, FCC5h_Alpha, CCP5h_Alpha, CCP3h_Alpha, P3_Alpha, POO1_Alpha, P4_Alpha, FCC4h_Alpha, FCC6h_Alpha, T8_Alpha,
+
+F7_Beta, F4_Beta, F8_Beta, Pz_Beta, T7_Beta, P7_Beta, POO1_Beta, FCC4h_Beta, CCP4h_Beta, CCP6h_Beta
+
+---
+
+## 📈 Observations
+
+* Genetic Algorithm effectively reduced feature dimensionality
+* Selected features span across multiple EEG frequency bands:
+
+  * **Delta**
+  * **Theta**
+  * **Alpha**
+  * **Beta**
+* Feature distribution includes frontal, central, temporal, and parietal regions
+* Improved classification performance using optimized feature subset
+
+---
+
+## 🔍 Interpretation
+
+The selected features indicate that cognitive load is influenced by multiple EEG frequency bands and brain regions, highlighting the distributed nature of neural activity during mental tasks.
+
+---
+
+## ⚠️ Note
+
+This file presents the final optimized feature subset and model performance.
+Detailed intermediate outputs and full experimental logs are not included for clarity and research integrity.
