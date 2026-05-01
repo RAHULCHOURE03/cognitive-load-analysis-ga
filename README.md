@@ -97,15 +97,12 @@ The complete raw dataset and detailed labeling pipeline are not publicly shared 
 
 ---
 
-## 📈 Results
+## 📊 Results
+- Achieved **97.34% accuracy** using Random Forest  
+- Improved performance using Genetic Algorithm-based feature selection  
+- Reduced feature space while maintaining high classification accuracy  
 
-* Genetic Algorithm improves feature selection efficiency
-* Reduction in feature space
-* Improved classification performance using Random Forest
-
-*(Add accuracy/metrics here if you want)*
-
----
+👉 See `results.txt` for detailed feature selection output
 
 ## 📁 Repository Structure
 
